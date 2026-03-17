@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beaver County MAC Coaches Association</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+  <!-- Header -->
+  <header class="bg-black text-white p-6">
+    <div class="max-w-6xl mx-auto flex justify-between items-center">
+      <h1 class="text-2xl font-bold">Beaver County MAC Coaches Association</h1>
+      <nav class="space-x-4">
+        <a href="#about" class="hover:underline">About</a>
+        <a href="#members" class="hover:underline">Members</a>
+        <a href="#events" class="hover:underline">Events</a>
+        <a href="#resources" class="hover:underline">Resources</a>
+        <a href="#contact" class="hover:underline">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="bg-yellow-500 text-black text-center py-16">
+    <h2 class="text-4xl font-bold mb-4">Developing Coaches. Building Champions.</h2>
+    <p class="text-lg">Serving Beaver County student-athletes through leadership, education, and collaboration.</p>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="max-w-6xl mx-auto py-12 px-6">
+    <h3 class="text-2xl font-bold mb-4">About Us</h3>
+    <p>The Beaver County MAC Coaches Association is dedicated to supporting coaches across all sports by providing professional development, networking opportunities, and resources to enhance student-athlete success.</p>
+  </section>
+
+  <!-- Members -->
+  <section id="members" class="bg-white py-12 px-6">
+    <div class="max-w-6xl mx-auto">
+      <h3 class="text-2xl font-bold mb-4">Member Schools</h3>
+      <ul class="grid grid-cols-2 md:grid-cols-3 gap-4">
+        <li>Beaver Falls</li>
+        <li>Aliquippa</li>
+        <li>Central Valley</li>
+        <li>Blackhawk</li>
+        <li>Hopewell</li>
+        <li>Ambridge</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Events -->
+  <section id="events" class="max-w-6xl mx-auto py-12 px-6">
+    <h3 class="text-2xl font-bold mb-4">Upcoming Events</h3>
+    <ul class="space-y-3">
+      <li>Coaches Clinic - April 2026</li>
+      <li>Summer Leadership Summit - June 2026</li>
+      <li>Fall Season Kickoff Meeting - August 2026</li>
+    </ul>
+  </section>
+
+  <!-- Resources -->
+  <section id="resources" class="bg-white py-12 px-6">
+    <div class="max-w-6xl mx-auto">
+      <h3 class="text-2xl font-bold mb-4">Resources</h3>
+      <ul class="list-disc pl-6">
+        <li>Practice Plans</li>
+        <li>Strength & Conditioning Programs</li>
+        <li>Leadership Development Materials</li>
+        <li>Fundraising Ideas</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="max-w-6xl mx-auto py-12 px-6">
+    <h3 class="text-2xl font-bold mb-4">Contact Us</h3>
+    <form class="grid gap-4 max-w-md">
+      <input type="text" placeholder="Name" class="p-2 border rounded">
+      <input type="email" placeholder="Email" class="p-2 border rounded">
+      <textarea placeholder="Message" class="p-2 border rounded"></textarea>
+      <button class="bg-black text-white p-2 rounded hover:bg-gray-800">Send</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-black text-white text-center p-4">
+    <p>© 2026 Beaver County MAC Coaches Association</p>
+  </footer>
+
+</body>
+</html>
+  
